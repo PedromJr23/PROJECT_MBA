@@ -1,0 +1,16 @@
+# Ambientes virtuais e cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variáveis de ambiente e chaves de API
+.env
+
+# Pastas temporárias e arquivos compactados
+Projeto/
+ProjetoMBA/
+.qodo/
+*.rar
+*.zip

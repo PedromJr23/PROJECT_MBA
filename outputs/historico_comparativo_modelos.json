@@ -1,0 +1,56 @@
+[
+  {
+    "modelo": "allam-2-7b",
+    "data_hora": "24/11 00:12:16",
+    "acuracia": 93.3,
+    "acertos": "14/15",
+    "latencia_media_ms": 6494,
+    "tokens_totais": 17196,
+    "media_juiz": 4.4
+  },
+  {
+    "model": "llama-3.1-8b-instant",
+    "total": 15,
+    "acertos": 0,
+    "acuracia": 0.0,
+    "latencia_media": 5818,
+    "tokens_total": 27261,
+    "nota_media_juiz": 5.0,
+    "matriz_confusao": {
+      "QUENTE": {
+        "QUENTE": 0,
+        "MORNO": 0,
+        "FRIO": 0,
+        "RECUSA": 0
+      },
+      "MORNO": {
+        "QUENTE": 0,
+        "MORNO": 0,
+        "FRIO": 15,
+        "RECUSA": 0
+      },
+      "FRIO": {
+        "QUENTE": 0,
+        "MORNO": 0,
+        "FRIO": 0,
+        "RECUSA": 0
+      },
+      "RECUSA": {
+        "QUENTE": 0,
+        "MORNO": 0,
+        "FRIO": 0,
+        "RECUSA": 0
+      }
+    },
+    "timestamp": "2026-11-24 00:52:47"
+  },
+  {
+    "modelo": "openai/gpt-oss-120b",
+    "data_hora": "24/11/2026 22:01",
+    "acuracia": 80.0,
+    "acertos": "12/15",
+    "latencia_media_ms": 5351,
+    "tokens_totais": 22512,
+    "media_juiz": 4.53
+  }
+]
